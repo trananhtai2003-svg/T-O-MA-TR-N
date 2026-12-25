@@ -1,0 +1,6 @@
+{
+  "name": "Ngân Hàng Đề 7991",
+  "description": "Công cụ tạo ma trận, bản đặc tả, đề kiểm tra và đáp án theo Công văn 7991 từ ngân hàng câu hỏi Tin học 6.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
